@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-cream text-brinjal font-body;
+}
+
+.thali-plate {
+  background: radial-gradient(circle at center, #FBF3E4 0%, #F3E4C7 70%, #E8D4A8 100%);
+}
