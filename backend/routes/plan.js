@@ -17,7 +17,7 @@ function pickFood(foods, category, region, dietType) {
     (f) =>
       f.thaliCategory === category &&
       (f.dietType === dietType || dietType === 'veg' && f.dietType === 'vegan') &&
-      (f.region === region || f.region === 'any')
+      (region === 'any' || f.region === region || f.region === 'any')
   );
   if (pool.length === 0) return null;
   return pool[Math.floor(Math.random() * pool.length)];
